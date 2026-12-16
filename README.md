@@ -1,5 +1,7 @@
 # Divergent-Reciprocal Multiplicative Supports, Binary Quadratic Norm Forms, Parity-Flip Criteria, and General-Base Smooth Divisible Gaps for Erdős Problem #257
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-16-000035.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000035)
+
 Machine-checked Lean 4 (`v4.35.0-rc2`) and Mathlib formalization packaged for the [Palomar Registry](https://palomar-registry.org), accompanying the manuscript *"Divergent-Reciprocal Multiplicative Supports, Binary Quadratic Norm Forms, Parity-Flip Criteria, and General-Base Smooth Divisible Gaps for Erdős Problem #257"* by **Edwin Jongsma** (`marvin@dionyziuz.com`).
 
 ## Mathematical Scope & Honest Limitations
